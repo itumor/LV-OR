@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Split a ZIP locally</title>
+<style>body{max-width:560px;margin:10vh auto;padding:24px;color:#143f43;background:#faf7ee;font:18px/1.5 system-ui}a{display:block;color:#80233b;padding:12px;background:white;margin:8px 0}</style>
+<h1>Split your ZIP locally</h1>
+<p>Choose the original ZIP. Save each part below and attach all parts to the same conversation. These parts must be joined before opening. Your original stays intact. This page sends nothing over the network.</p>
+<input id="file" type="file" accept=".zip"><div id="parts"></div>
+<script>
+const parts=document.querySelector('#parts'), size=30*1024*1024;
+document.querySelector('#file').onchange=e=>{
+ for(const a of parts.children)URL.revokeObjectURL(a.href);
+ parts.replaceChildren();
+ const f=e.target.files[0];if(!f)return;
+ const count=Math.ceil(f.size/size);
+ for(let i=0;i<count;i++){
+  const a=document.createElement('a');
+  a.download='LV.zip.'+String(i+1).padStart(3,'0');
+  a.href=URL.createObjectURL(f.slice(i*size,(i+1)*size,'application/octet-stream'));
+  a.textContent='Save part '+(i+1)+' of '+count;
+  parts.append(a);
+ }
+};
+</script>
