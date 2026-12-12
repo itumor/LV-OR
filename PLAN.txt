@@ -1,0 +1,12 @@
+RIGA  •  13–17 DEC 2026    |    CP-SAT OPTIMAL    |    practice only
+W Writing — unknown • historical priority only → 5 requested blocks
+R Reading — unknown • historical priority only → 4 requested blocks
+L Listening — unknown • historical priority only → 2 requested blocks
+S Speaking — unknown • historical priority only → 2 requested blocks
+13 Dec   30 min   Writing (W1) → Reading (R1) → Listening (L1)
+14 Dec   30 min   Speaking (S1) → Writing (W2) → Reading (R2)
+15 Dec   30 min   Writing (W3) → Reading (R3) → Listening (L2)
+16 Dec   20 min   Writing (W4) → Speaking (S2)
+17 Dec   20 min   Writing (W5) → Reading (R4)
+Remaining: 130 min. Equal blocks to cover largest quota: 200 min.
+Next: Writing • 10 min • unknown • historical priority only • use fresh material in START.html

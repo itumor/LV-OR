@@ -1,0 +1,61 @@
+test_caps (__main__.Check.test_caps) ... ok
+test_invalid (__main__.Check.test_invalid) ... ok
+test_minimum (__main__.Check.test_minimum) ... ok
+test_pause (__main__.Check.test_pause) ... ok
+test_relapse (__main__.Check.test_relapse) ... ok
+test_unseen_tasks (__main__.Check.test_unseen_tasks) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.150s
+
+OK
+RIGA  •  13–17 DEC 2026    |    CP-SAT OPTIMAL    |    practice only
+W Writing — unknown • historical priority only → 5 requested blocks
+R Reading — unknown • historical priority only → 4 requested blocks
+L Listening — unknown • historical priority only → 2 requested blocks
+S Speaking — unknown • historical priority only → 2 requested blocks
+13 Dec   30 min   Writing (W1) → Reading (R1) → Listening (L1)
+14 Dec   30 min   Speaking (S1) → Writing (W2) → Reading (R2)
+15 Dec   30 min   Writing (W3) → Reading (R3) → Listening (L2)
+16 Dec   20 min   Writing (W4) → Speaking (S2)
+17 Dec   20 min   Writing (W5) → Reading (R4)
+Remaining: 130 min. Equal blocks to cover largest quota: 200 min.
+Next: Writing • 10 min • unknown • historical priority only • use fresh material in START.html
+RIGA  •  13–17 DEC 2026    |    CP-SAT OPTIMAL    |    practice only
+W Writing — unknown • historical priority only → 5 requested blocks
+R Reading — unknown • historical priority only → 4 requested blocks
+L Listening — unknown • historical priority only → 2 requested blocks
+S Speaking — unknown • historical priority only → 2 requested blocks
+13 Dec   20 min   Writing (W1) → Reading (R1)
+14 Dec   20 min   Listening (L1) → Speaking (S1)
+15 Dec   20 min   Writing (W2) → Reading (R2)
+16 Dec   20 min   Listening (L2) → Speaking (S2)
+17 Dec   20 min   Writing (W3) → Reading (R3)
+Remaining: 100 min. Equal blocks to cover largest quota: 200 min.
+UNMET Writing 2 blocks. Time or distinct days insufficient.
+UNMET Reading 1 blocks. Time or distinct days insufficient.
+Next: Writing • 10 min • unknown • historical priority only • use fresh material in START.html
+Synthetic scores only
+RIGA  •  13–17 DEC 2026    |    CP-SAT OPTIMAL    |    practice only
+W Writing [4] promising • confirm on a new task → 1 requested blocks
+R Reading — unknown • historical priority only → 4 requested blocks
+L Listening — unknown • historical priority only → 2 requested blocks
+S Speaking — unknown • historical priority only → 2 requested blocks
+13 Dec   20 min   Reading (R1) → Listening (L1)
+14 Dec   30 min   Speaking (S1) → Reading (R2) → Writing (W2)
+15 Dec   20 min   Reading (R3) → Listening (L2)
+16 Dec   10 min   Speaking (S2)
+17 Dec   10 min   Reading (R4)
+Remaining: 90 min. Equal blocks to cover largest quota: 160 min.
+Next: Reading • 10 min • unknown • historical priority only • use fresh material in START.html
+RIGA  •  13–17 DEC 2026    |    CP-SAT OPTIMAL    |    practice only
+W Writing [4, 5] two strong practice results • pause → 0 requested blocks
+R Reading — unknown • historical priority only → 4 requested blocks
+L Listening — unknown • historical priority only → 2 requested blocks
+S Speaking — unknown • historical priority only → 2 requested blocks
+14 Dec   20 min   Reading (R1) → Listening (L1)
+15 Dec   20 min   Speaking (S1) → Reading (R2)
+16 Dec   20 min   Reading (R3) → Listening (L2)
+17 Dec   20 min   Reading (R4) → Speaking (S2)
+Remaining: 80 min. Equal blocks to cover largest quota: 160 min.
+Next: Reading • 10 min • unknown • historical priority only • use fresh material in START.html

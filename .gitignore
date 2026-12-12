@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+results.csv
+*.zip
+*.zip.*
+private/
